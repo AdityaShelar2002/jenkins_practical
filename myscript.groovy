@@ -9,7 +9,7 @@ pipeline {
         }
         stage('install') {
             steps {
-                echo "Installing nginx"
+                echo "Installing nginx and copy index files"
                 sh ''' 
                 sudo apt-get install nginx -y 
                 sudo systemctl start nginx
