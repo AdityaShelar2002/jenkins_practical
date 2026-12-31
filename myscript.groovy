@@ -15,7 +15,7 @@ pipeline {
                 sudo systemctl start nginx
                 sudo systemctl enable nginx
                 sudo systemctl status nginx --no-pager
-                sudo cp index.html /var/www/html/index.html
+                sudo cp index.html /var/www/html/index.html 
                 '''
             }
         }
@@ -31,7 +31,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying....'
+                echo 'Deploying..'
             }
         }
     }
